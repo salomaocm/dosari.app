@@ -1,5 +1,10 @@
 {
 	"appId": "br.com.dosari.app",
 	"appName": "Dosari",
-	"webDir": "www"
+	"webDir": "www",
+	"android": {
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false,
+		"captureInput": false
+	}
 }

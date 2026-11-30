@@ -1,6 +1,6 @@
 # Dosari — como gerar o APK
 
-Este é o projeto Android do Dosari (versão 2.15.3). O APK não foi gerado aqui porque o ambiente
+Este é o projeto Android do Dosari (versão 2.24.1). O APK não foi gerado aqui porque o ambiente
 onde o projeto foi montado não consegue baixar o Android SDK. O projeto está pronto: basta uma
 das duas opções abaixo.
 
@@ -39,9 +39,8 @@ Os dados da versão HTML ficam no navegador, separados dos do app. Para migrar:
   o código `MC1:...` para o Dosari, importa sozinho.
 - O ícone e a tela de abertura usam a identidade do Dosari (verde).
 
-## Para quem quiser publicar na Play Store
-Precisa de uma conta de desenvolvedor Google, de um pacote **.aab** (`./gradlew bundleRelease`) e de uma chave de
-assinatura própria e secreta (não a deste projeto). Se quiser, peça e eu preparo.
+## Publicar na Play Store (acaba com o aviso do Bloqueador automático)
+O workflow já gera o `.aab` (artifact **Dosari-AAB**). Passo a passo completo, política de privacidade e textos da ficha em `loja/` (arquivo `PUBLICAR-NA-LOJA.md`).
 
 ## Observações técnicas
 - Pacote: `br.com.dosari.app` · Capacitor 8 · Java 21 · minSdk 24 (Android 7+) · targetSdk 36.
